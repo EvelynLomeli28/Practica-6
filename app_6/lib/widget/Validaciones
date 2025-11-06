@@ -1,0 +1,47 @@
+Validaciones
+
+Numeros
+^[0-9]+$
+
+decimales
+^[0-9]+(\.[0-9]+)?$
+
+solo letras
+^[A-Za-z]+$
+
+letras y espacios
+^[A-Za-z ]+$
+
+mayusculas
+^[A-Za-z ]+$
+
+minusculas
+^[a-z]+$
+
+un nombre con mayusculas
+^[A-Z][a-z]+$
+
+nombre y apellido inician con mayusculas
+^([A-Z][a-z]+)(\s[A-Z][a-z]+)*$
+
+correo con solo un arroba
+^[^@]+@[^@]+\.[a-zA-Z]{2,}$
+
+correo con restricciones mayores
+^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+
+numeros pares
+^[0-9]*[02468]$
+
+numeros impares
+^[0-9]*[13579]$
+
+que no esten vacios los campos
+1 caracter
+^.+$
+
+números, letras y espacios
+final RegExp numLetrasEspacios = RegExp(r'^[a-zA-Z0-9\s]+$');
+
+
+
